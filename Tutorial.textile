@@ -6,22 +6,22 @@ h2. Finding the Add-on
 
 Please follow the instructions for the application you're using.
 
-h3. Firefox 2 and 3
+h3. Firefox 3+ and Thunderbird 3+
 
-In Firefox, there are two ways to open the Password Exporter dialog:
-* Open the Firefox Preferences/Options window, click on the Security tab, and click the Import/Export Passwords button.
+There are two ways to open the Password Exporter dialog:
+* Open the Firefox or Thunderbird Preferences/Options window, click on the Security tab, and click the Import/Export Passwords button.
 * Open the Add-on Manager by going to Tools -> Add-ons. Locate Password Exporter in the Extensions tab and click Preferences.
 
-h3. Firefox 1.5 and Thunderbird
+h3. SeaMonkey 2
 
-In Firefox 1.5 and Thunderbird, there are three ways to open the Password Exporter dialog:
+* Open the Add-on Manager by going to Tools -> Add-ons Manager. Locate Password Exporter in the Extensions tab and click Preferences.
+
+h3. Legacy Versions (Firefox 1.5 & 2, Thunderbird 1.5 & 2)
+
+In older versions of Firefox and Thunderbird, there are three ways to open the Password Exporter dialog:
 * Open the Firefox/Thunderbird Preferences/Options window, click on the Privacy tab, click on the Passwords sub-tab, and click the Import/Export Passwords button.
 * Open the Firefox/Thunderbird Preferences/Options window, click on the Privacy tab, click on the Passwords sub-tab, click on the View Saved Passwords button, and click on the Import/Export tab.
 * Open the Extension/Add-on Manager by going to Tools -> Extensions or Add-ons. Locate Password Exporter in the Extensions tab and click Preferences.
-
-h3. Other Applications
-
-Other applications use some combination of the above methods for access. The most reliable way to find the dialog is to use the Add-ons Manager as mentioned above.
 
 h2. Exporting Passwords
 
