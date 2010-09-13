@@ -1,0 +1,59 @@
+h2. *v1.2* - _Aug. 3, 2009_
+* Bugfix only release (no new features)
+* Fixes problem with importing/exporting certain characters
+* Fixes problem with having both a formSubmitURL and httpRealm
+* Renames "encryption" to the more accurate "obfuscation" option
+
+h2. *v1.1* - _Jan. 4, 2008_
+* Added Firefox 3 support with new Login Manager
+* Removed Firefox 1.5 support. _Please see the [FAQ] for details._
+* Major code rewrite
+* Added locale: ja-JP
+* Fixed many miscellaneous bugs:
+** Importing/exporting files without a file extension will now work properly.
+* New features for all applications:
+** Exports will now have a filename pre-populated with the current date
+* New features for Firefox 3 only:
+** Importing will now show a live progress bar of the status and count
+** It is now possible to cancel an import after it has started.
+** If some entries could not be imported, a View Details link will indicate which hosts and the reason for the error.
+
+h2. *v1.0.6* - _Nov. 12, 2006_
+* Added locales: da-DK, hr-HR
+* Added Songbird support
+* Revamped debug tool to provide more detailed analysis
+* Bad password entries should no longer cause empty export files; they will simply be skipped
+* Added ability to show details for the bad password entries
+
+h2. *v1.0.5* - _Oct. 10, 2006_
+* Added locales: de-DE, hu-HU, pl-PL, sq-AL, tr-TR, uk-UA
+* Updated Firefox 2 compatability
+* Added security notice on first-run
+
+h2. *v1.0.4* - _Jul. 20, 2006_
+* Added locales: es-AR, es-ES, fa-IR, fr-FR, it-IT, nl-NL, pt-BR, ru-RU, zh-TW
+* "Encryption" will now "encrypt" usernames as well as passwords
+* Added ability to export to both CSV and XML
+* Added debug tool from 1.0.3+debug
+* Added View Saved Passwords button to dialog window
+* Fixed miscellaneous bugs with exports producing blank files
+* Fixed miscellaneous bugs
+* Added MPL
+
+h2. *v1.0.3* - _Jul. 9, 2006_
+* Added support for Firefox 2.0 and 3.0a1
+* Added support for Flock
+* Added button on Privacy tab of Preferences since tabbed window does not exist in Firefox 2.0+
+
+h2. *v1.0.2* - _Jul. 7, 2006_
+* Added this website
+* Added support for Mozilla Thunderbird
+* Changed export type from CSV to XML
+* Added sk-SK locale
+
+h2. *v1.0.1* - _Jul. 2, 2006_
+* Fixed bug with actually using the imported passwords
+* Converted text to locale system
+
+h2. *v1.0* - _Jun. 25, 2006_
+* Initial Release
