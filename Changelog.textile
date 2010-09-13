@@ -1,3 +1,8 @@
+h2. *v1.2.1* - _Aug. 29, 2010_
+* Adds support for Firefox 4, Thunderbird 3.1, and SeaMonkey 2
+* Removes support for Firefox 2, Thunderbird 2, Flock, and Songbird
+* New locales: cs-CZ, el, he-IL, pt-PT, sr, sv-SE, zh-CN
+
 h2. *v1.2* - _Aug. 3, 2009_
 * Bugfix only release (no new features)
 * Fixes problem with importing/exporting certain characters
