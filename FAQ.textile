@@ -18,4 +18,8 @@ This isn't a problem however, as a blank formSubmitURL serves as a wildcard. In 
 
 h3. Why was Firefox 1.5 support removed?
 
-In the rewrite of Password Exporter for Firefox 3, new JavaScript functions were used that are not available in Firefox 1.5. Password Exporter "1.0.6":https://addons.mozilla.org/en-US/firefox/addons/versions/2848 is the last version that supports Firefox 1.5 and can be used to export passwords and then import with any version of Password Exporter 1.0.6 or greater. It is not possible, however, to import a file that was exported with a later version than 1.0.6 into Firefox 1.5. And if you didn't know, you should strongly consider upgrading to an officially supported version of Firefox.
+In the rewrite of Password Exporter for Firefox 3, new JavaScript functions were used that are not available in Firefox 1.5. Password Exporter "1.0.6":https://addons.mozilla.org/en-US/firefox/addon/2848/versions/ is the last version that supports Firefox 1.5 and can be used to export passwords and then import with any version of Password Exporter 1.0.6 or greater. It is not possible, however, to import a file that was exported with a later version than 1.0.6 into Firefox 1.5. And if you didn't know, you should strongly consider upgrading to an officially supported version of Firefox.
+
+h3. Why was Firefox 2 and Thunderbird 2 support removed? (August 2010)
+
+The Password Manager architecture was revamped in Firefox 3 and Thunderbird 3, which made supporting both architectures and user interfaces difficult. Password Exporter "1.2":https://addons.mozilla.org/en-US/firefox/addon/2848/versions/ is the last version that supports Firefox 2 and Thunderbird 2, and can be used to export passwords and then import with any version of Password Exporter 1.2 or greater. And if you didn't know, you should strongly consider upgrading to an officially supported version of Firefox and Thunderbird.
