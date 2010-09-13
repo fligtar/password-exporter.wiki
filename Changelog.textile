@@ -11,7 +11,7 @@ h2. *v1.2* - _Aug. 3, 2009_
 
 h2. *v1.1* - _Jan. 4, 2008_
 * Added Firefox 3 support with new Login Manager
-* Removed Firefox 1.5 support. _Please see the [FAQ] for details._
+* Removed Firefox 1.5 support. _Please see the [[FAQ]] for details._
 * Major code rewrite
 * Added locale: ja-JP
 * Fixed many miscellaneous bugs:
