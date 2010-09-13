@@ -1,4 +1,4 @@
-Password Exporter is an extension for Mozilla Firefox and Thunderbird that allows you to export and import your saved passwords and disabled login hosts from Password Manager. The logins will be exported to an XML(Extensible Markup Language) or CSV(Comma Separated Values) file and can then be imported into another application or computer that has Password Exporter installed.
+Password Exporter is an extension for Mozilla Firefox, Thunderbird, and SeaMonkey that allows you to export and import your saved passwords and disabled login hosts from Password Manager. The logins will be exported to an XML(Extensible Markup Language) or CSV(Comma Separated Values) file and can then be imported into another application or computer that has Password Exporter installed.
 
 "Download it":https://addons.mozilla.org/addon/2848 from Mozilla Add-ons or see what's new in the [[Changelog]]
 
